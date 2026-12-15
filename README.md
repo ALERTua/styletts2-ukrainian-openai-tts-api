@@ -3,6 +3,9 @@
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/StandWithUkraine.svg)](https://stand-with-ukraine.pp.ua)
 [![Russian Warship Go Fuck Yourself](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/badges/RussianWarship.svg)](https://stand-with-ukraine.pp.ua)
 
+> [!WARNING]
+> This project is archived and gets no more updates. Use [ha-holos-tts](https://github.com/ALERTua/ha-holos-tts) instead. It runs the newer HolosTTS model of the same author in one container, and it keeps the same OpenAI API on port 8000. Read the [migration guide](https://github.com/ALERTua/ha-holos-tts/blob/main/docs/migrating-from-styletts2.md).
+
 Repository: [ALERTua/styletts2-ukrainian-openai-tts-api](https://github.com/ALERTua/styletts2-ukrainian-openai-tts-api)
 
 GitHub Docker Registry: https://github.com/ALERTua/styletts2-ukrainian-openai-tts-api/pkgs/container/styletts2-ukrainian-openai-tts-api
