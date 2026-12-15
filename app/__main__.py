@@ -49,6 +49,12 @@ def strtobool(val: str | bool | int) -> int:  # distutil strtobool
 logging.basicConfig(level=logging.DEBUG)
 LOG = logging.getLogger("app")
 
+MIGRATION_GUIDE_URL = "https://github.com/ALERTua/ha-holos-tts/blob/main/docs/migrating-from-styletts2.md"
+LOG.warning(
+    "This project is archived and gets no more updates. "
+    f"Move to ha-holos-tts, which keeps the same API on the same port: {MIGRATION_GUIDE_URL}"
+)
+
 app = FastAPI()
 # noinspection PyTypeChecker
 app.add_middleware(
